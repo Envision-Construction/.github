@@ -1,0 +1,7 @@
+{
+  "name": "Python CI (Envision)",
+  "description": "Ruff lint + format + pytest with coverage across Python 3.11/3.12.",
+  "iconName": "python",
+  "categories": ["Python"],
+  "filePatterns": ["pyproject.toml", "requirements.txt", "setup.py"]
+}

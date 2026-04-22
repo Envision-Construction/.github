@@ -1,0 +1,7 @@
+{
+  "name": "CodeQL (Envision)",
+  "description": "Weekly + PR CodeQL scan with security-and-quality queries. SHA-pinned.",
+  "iconName": "github",
+  "categories": ["Security"],
+  "filePatterns": ["pyproject.toml", "requirements.txt", "package.json", "*.swift"]
+}

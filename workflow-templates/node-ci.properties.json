@@ -1,0 +1,7 @@
+{
+  "name": "Node CI (Envision)",
+  "description": "npm ci + lint + typecheck + test across Node 20/22. Respects --if-present.",
+  "iconName": "nodejs",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json"]
+}

@@ -1,0 +1,49 @@
+name: Feature request
+description: Propose a new feature or enhancement
+title: "[feat]: "
+labels: ["feature", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. The clearer your description of the problem and desired outcome, the better we can scope and prioritize it.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What are you trying to accomplish? What's blocking you today?
+      placeholder: I'm trying to X, but the current behavior makes it hard because Y.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Sketch your ideal outcome. APIs, UX, flows, command signatures — whatever you have.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What other approaches did you think about? Why aren't they sufficient?
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: How impactful is this to you?
+      options:
+        - Nice to have
+        - Meaningful improvement
+        - Blocking my workflow
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Links, references, screenshots, competing products.
