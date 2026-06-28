@@ -19,8 +19,8 @@
 
 ## Contact
 
-- General: [hello@envisionconstruction.com](mailto:hello@envisionconstruction.com)
-- Security: [security@envisionconstruction.com](mailto:security@envisionconstruction.com)
+- General: [hello@envsn.com](mailto:hello@envsn.com)
+- Security: [security@envsn.com](mailto:security@envsn.com)
 
 ---
 
