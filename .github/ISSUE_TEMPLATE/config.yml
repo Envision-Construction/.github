@@ -4,8 +4,5 @@ contact_links:
     url: https://github.com/Envision-Construction/.github/security/advisories/new
     about: Report a security issue privately. Do NOT open a public issue.
   - name: Engineering support
-    url: mailto:engineering@envisionconstruction.com
+    url: mailto:hello@envsn.com
     about: Reach the engineering team by email.
-  - name: GitHub Discussions
-    url: https://github.com/orgs/Envision-Construction/discussions
-    about: Ask questions, share ideas, or discuss with the community.

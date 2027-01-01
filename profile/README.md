@@ -6,7 +6,7 @@
 
 - **Envision Oversight** (Envision OS): the operating system of development. Construction and development management that turns a project from a black box into a glass box, using LiDAR, digital twins, AI cost modeling, and owner-side verification.
 - **Envision-MCP**: unified MCP gateway to the construction stack (Intuit Enterprise Suite, Buildr, Rippling, Slack, Gmail, Google Workspace), 560+ tools.
-- **Appraise by Envision**: AI-assisted commercial real estate valuation.
+- **Appraise by Envision**: Property evidence and construction-cost scenarios.
 
 ## Stack
 

@@ -40,4 +40,4 @@ By contributing, you agree that your contributions are licensed under the same l
 
 ## Questions?
 
-Open a [discussion](https://github.com/orgs/Envision-Construction/discussions) or email [engineering@envisionconstruction.com](mailto:engineering@envisionconstruction.com).
+Email [hello@envsn.com](mailto:hello@envsn.com).
