@@ -14,7 +14,7 @@ This repository provides **organization-wide defaults** for every repo under [En
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Bug report form |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Feature request form |
 | `.github/ISSUE_TEMPLATE/config.yml` | Routes bug/feature/security/support |
-| `.github/dependabot.yml` | Keeps this repo's actions fresh |
+| `.github/dependabot.yml` | Configured for `/`; currently does not update `workflow-templates/` |
 | `workflow-templates/` | Starter workflows selectable from the Actions UI |
 
 ## Overriding defaults
