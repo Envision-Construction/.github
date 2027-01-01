@@ -11,7 +11,7 @@ We support the latest release of each repository on the `main` branch. Older bra
 Report security issues privately via one of the following:
 
 1. **Preferred:** [Private vulnerability reporting](https://github.com/Envision-Construction/.github/security/advisories/new) on the affected repository.
-2. **Email:** [security@envisionconstruction.com](mailto:security@envisionconstruction.com) — PGP key available on request.
+2. **Email:** [security@envsn.com](mailto:security@envsn.com) - PGP key available on request.
 
 Include, if possible:
 
@@ -34,7 +34,7 @@ Include, if possible:
 In scope:
 
 - All repositories under the [Envision-Construction](https://github.com/Envision-Construction) organization
-- Deployed services under `*.envisionconstruction.com` and `*.envsn.com`
+- Deployed services under `*.envsn.com`
 - Official NPM and PyPI packages published by Envision
 
 Out of scope:
